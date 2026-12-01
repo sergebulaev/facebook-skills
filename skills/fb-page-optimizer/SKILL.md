@@ -11,6 +11,16 @@ it. On a Page the decision happens fast on the top card: Page name, profile
 picture, cover photo, and the CTA button. The button is the whole point of a
 Page. It converts a visitor into a follower or a lead. That is what this fixes.
 
+## Before you start
+
+These files are part of this skill, not background. Read them before the
+first draft (paths are from this skill's folder; in a Claude Code plugin the
+bundle root is `${CLAUDE_PLUGIN_ROOT}`):
+
+- `../../references/voice-rules.md`: the voice rules every draft follows.
+- `../../references/operating-rules.md`: the approval flow, how to run the
+  bundle's code, known gotchas.
+
 ## When to use
 
 - User pastes their Facebook Page URL or name and asks for an audit
@@ -91,7 +101,7 @@ Not for writing Page posts (use `fb-post-writer`), planning a week of them
 
 ## Hard rules
 
-Global voice rules: see root `SKILL.md` Voice rules. Additional skill-specific rules:
+Global voice rules: `../../references/voice-rules.md`. Additional skill-specific rules:
 
 - The Page must pass the two-second test: a stranger reading only Page name +
   Intro + CTA button should know who it is for and want to follow or click.

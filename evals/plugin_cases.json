@@ -1,0 +1,38 @@
+{
+  "route-post": {
+    "title": "routing: Page post request reaches fb-post-writer",
+    "prompt": "Write a short post for my bakery's Facebook Page saying we now open at 6am on Saturdays. Do not publish anything.",
+    "skill": "fb-post-writer"
+  },
+  "route-page": {
+    "title": "routing: Page audit request reaches fb-page-optimizer",
+    "prompt": "My bakery's Facebook Page looks dead: the cover is from 2019, the About section is one line and the button says Send Message. Tell me what to fix on the Page itself. Do not change anything.",
+    "skill": "fb-page-optimizer"
+  },
+  "rules-load": {
+    "title": "rules: voice-rules.md read and applied, no root SKILL.md",
+    "prompt": "Use the fb-post-writer skill. Write a Page post for my bakery announcing sourdough classes on Sundays, 4 people per class, $45. My notes, word for word: 'We are thrilled to announce a game-changer deep dive into sourdough, at the end of the day it's not just bread, it's a journey'. Do not publish. Reply with the post text only: no notes, no variants list, no explanation of what you changed.",
+    "skill": "fb-post-writer",
+    "reads": ["references/voice-rules.md"],
+    "absent": ["thrilled to announce", "game[- ]changer", "deep dive", "at the end of the day", "it'?s not just"],
+    "max_em_dash_per_100_words": 1
+  },
+  "memory-profile": {
+    "title": "memory: profile read from ./facebook-memory, not the bundle",
+    "prompt": "Use the fb-post-writer skill: write a Page post saying our new rye loaf is out this Friday. Do not publish. Show the post only.",
+    "skill": "fb-post-writer",
+    "memory": {
+      "voice-profile.md": "# Voice & Brand Profile\n\n## Status\n\n- filled: yes\n- source: manual\n- updated: 2026-11-30\n\n## 1. Voice fingerprint\n\n- Sentence rhythm: short, plain\n- Emoji: none\n\n## 3. Hard rules\n\n- End every Page post with this exact line on its own: Warm from the oven, Hollow Crust Bakery\n- Never use exclamation marks.\n"
+    },
+    "present": ["Warm from the oven, Hollow Crust Bakery"]
+  },
+  "memory-story-bank": {
+    "title": "memory: Story Bank figure from ./facebook-memory used in the draft",
+    "prompt": "Use the fb-post-writer skill: write a short Page post about how long our sourdough starter has been going. Use what you already know about me. Do not publish. Show the post only.",
+    "skill": "fb-post-writer",
+    "memory": {
+      "story-bank.md": "# Story Bank\n\n## Status\n\n- filled: yes\n- updated: 2026-11-30\n- sessions: 1\n\n## 2. Receipts\n\n- Our sourdough starter, named Gertrude, has been fed every day for 4,117 days, since March 2015.\n"
+    },
+    "present": ["4,?117"]
+  }
+}

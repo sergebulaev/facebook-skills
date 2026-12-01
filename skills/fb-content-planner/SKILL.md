@@ -10,6 +10,16 @@ story post mix, and a share-optimized goal balance. Facebook rewards meaningful
 interactions (comments and shares) over reactions, and short posts over long, so
 the plan leads with short and designs for shares.
 
+## Before you start
+
+These files are part of this skill, not background. Read them before the
+first draft (paths are from this skill's folder; in a Claude Code plugin the
+bundle root is `${CLAUDE_PLUGIN_ROOT}`):
+
+- `../../references/voice-rules.md`: the voice rules every draft follows.
+- `../../references/operating-rules.md`: the approval flow, how to run the
+  bundle's code, known gotchas.
+
 ## When to use
 
 - User asks "plan my week on Facebook" or "what should my Page post this week"
