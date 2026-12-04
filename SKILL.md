@@ -19,6 +19,7 @@ reads the rules it runs on from `references/` itself.
 
 - **Writing a short punchy Page post or a longer story post** -> use `fb-post-writer`
 - **Removing AI tells from a draft, or auditing it before posting** -> use `fb-humanizer` (rewrite plus `--mode audit` pre-publish review, which folds in the post-audit sub-tool)
+- **Checking a draft against your own rules, building those rules, or learning from what you changed before posting** -> use `fb-humanizer` with `--mode judge`, `--mode rubric-setup` or `--mode learn`
 - **Repurposing a LinkedIn post, X thread, blog, or newsletter into a native Page post** -> use `fb-repurposer`
 - **Reverse-engineering the hook from a high-share Page post** -> use `fb-hook-extractor`
 - **Drafting replies to comments on your Page's posts** -> use `fb-engagement-drafter`
@@ -33,7 +34,8 @@ reads the rules it runs on from `references/` itself.
 |---|---|
 | `references/voice-rules.md` | the voice rules every draft follows |
 | `references/operating-rules.md` | the approval flow, how to run `lib/`, URL shapes, known gotchas |
-| `references/memory.md` | where your Voice Profile and Story Bank live, so an update never wipes them |
+| `references/memory.md` | where your Voice Profile, Story Bank, rules (**rubric.md**) and approved posts live, so an update never wipes them; which rule wins |
+| `references/source-grounding.md` | `[MY TAKE]` for opinions you did not give, quotes word for word |
 | `references/hook-formulas.md`, `references/algorithm-heuristics.md` | the research the skills draw on |
 | `references/untrusted-content.md`, `references/mcp-read-layer.md` | reading other people's posts safely, and on claude.ai |
 
